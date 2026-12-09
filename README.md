@@ -15,6 +15,7 @@ For the bad memory, listing various tools thay you may needed as a frontend deve
 7. [Framework](#framework)
 8. [Image tools](#image-tools)
 9. [Online playground](#online-playground)
+10. [Data tools](#data-tools)
 
 
 ## Design
@@ -86,6 +87,11 @@ For the bad memory, listing various tools thay you may needed as a frontend deve
 
 - [tinypng](https://tinypng.com/)
 - [ezgif](https://ezgif.com/video-to-gif)
+
+
+## Data tools
+
+- [BestJSON](https://bestjson.com/) - Format, validate and compare JSON locally in the browser without an account.
 
 
 ## Online playground
